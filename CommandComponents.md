@@ -26,7 +26,59 @@ Most commands are made up of a generic set of options and then have one or more 
 
 ### Common properties reference
 
-tbd
+Most commands include a standard set of fields - those that do not or have special restritions will mention in the docs.
+
+#### Basic parameters
+
+Lets look at how we can produce this command:
+
+```
+usage: demo say [<flags>] <message>
+
+Says something using the cowsay command
+
+The command called defaults to cowsay but can be configured using the Cowsay configuration item
+
+Flags:
+  --help             Show context-sensitive help (also try --help-long and --help-man).
+  --cowfile=COWFILE  Use a specific cow file
+
+Args:
+  <message>  The message to display
+```
+
+It's made up of a `commands` member that has these properties:
+
+```yaml
+# The name in the command: 'example say ....' (required)
+name: say
+
+# Optionally you can run 'example say hello' or 'example s hello' (optional)
+aliases:
+  - s 
+
+# Help showng in output of 'example help say' or 'example say --help` (required)
+description: |
+  Says something using the cowsay command
+
+  The command called defaults to cowsay but can be
+  configured using the Cowsay configuration item
+
+# Selects the kind of command, see below (required)
+type: exec # or any other known type
+
+# Arguments to accept (optional)
+arguments:
+ - name: message
+   description: The message to display
+   required: true
+
+# Flags to accept (optional)
+flags:
+  - name: cowfile
+    description: Use a specific cow file
+```
+
 
 ### `parent` reference
 
