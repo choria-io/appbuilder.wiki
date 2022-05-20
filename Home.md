@@ -1,0 +1,16 @@
+The `appbuilder` projects wraps multiple shell commands in a single user-friendly CLI application.
+
+## Overview Topics
+
+ * Introduction
+ * Installation and Getting Started
+
+## Reference
+
+ * Command Types
+   * `parent` - zero function placeholder in sub command hierarchies
+   * `exec` - executes commands
+
+## Developer Topics
+
+ * Extending `appbuilder` (tba)
