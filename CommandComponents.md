@@ -84,7 +84,9 @@ commands: []
 
 A parent is a placeholder, you can have a command like `example deploy status` and `example deploy upgrade`, here the `deploy` is a `parent`. It's just there to group related commands and takes no action on it's own.
 
-It requires the the `name`, `description`, `type` and `commands` and the optional `aliases`.  It does not accept `flags`, `arguments` or `confirm_prompt`.
+It requires the the `name`, `description`, `type` and `commands` and the optional `aliases`.
+
+It does not accept `flags`, `arguments` or `confirm_prompt`.
 
 ```yaml
 name: deploy
