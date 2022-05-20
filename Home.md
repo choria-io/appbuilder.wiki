@@ -7,7 +7,7 @@ The `appbuilder` projects wraps multiple shell commands in a single user-friendl
 
 ## Reference
 
- * Command Types
+ * [Command Components](CommandComponents)
    * `parent` - zero function placeholder in sub command hierarchies
    * `exec` - executes commands
 
