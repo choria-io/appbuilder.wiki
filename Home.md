@@ -13,4 +13,4 @@ The `appbuilder` projects wraps multiple shell commands in a single user-friendl
 
 ## Developer Topics
 
- * Extending `appbuilder` (tba)
+ * Extending `appbuilder` with your own commands
