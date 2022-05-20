@@ -77,6 +77,9 @@ arguments:
 flags:
   - name: cowfile
     description: Use a specific cow file
+
+# Sub commands to create below this one (optional, but see specific references)
+commands: []
 ```
 
 
