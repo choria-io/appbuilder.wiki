@@ -1,3 +1,5 @@
+# Introduction
+
 ## Command Components
 
 The system primarily is there to execute a type of command somewhere in the hierarchy of a CLI tools sub commands.
@@ -13,6 +15,8 @@ Generally I would suggest nested commands are structured as `root -> parent -> p
 Often we need to pass some parameters to commands, for example if we have one to upgrade some software it might be `demo upgrade 1.2.3`.  Here the `1.2.3` is an argument, you can have a number of arguments and they can be set to be required or optional.  If you have multiple arguments an optional one can not be before a required one.
 
 Flags are generally kept for optional items like `demo upgrade 1.2.3 --channel=nightly`, here we pass a flag `--channel`. At present we only support flags with string values.  We intend to support enums of valid values and boolean flags.
+
+# Reference
 
 ## Command Types
 
