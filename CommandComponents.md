@@ -28,8 +28,6 @@ Most commands are made up of a generic set of options and then have one or more 
 
 Most commands include a standard set of fields - those that do not or have special restritions will mention in the docs.
 
-#### Basic parameters
-
 Lets look at how we can produce this command:
 
 ```
@@ -53,10 +51,6 @@ It's made up of a `commands` member that has these properties:
 # The name in the command: 'example say ....' (required)
 name: say
 
-# Optionally you can run 'example say hello' or 'example s hello' (optional)
-aliases:
-  - s 
-
 # Help showng in output of 'example help say' or 'example say --help` (required)
 description: |
   Says something using the cowsay command
@@ -66,6 +60,10 @@ description: |
 
 # Selects the kind of command, see below (required)
 type: exec # or any other known type
+
+# Optionally you can run 'example say hello' or 'example s hello' (optional)
+aliases:
+  - s 
 
 # Arguments to accept (optional)
 arguments:
@@ -85,7 +83,17 @@ commands: []
 
 ### `parent` reference
 
-tbd
+A parent is a placeholder, you can have a command like `example deploy status` and `example deploy upgrade`, here the `deploy` is a `parent`. It's just there to group related commands and takes no action on it's own.
+
+It requires the the `name`, `description`, `type` and `commands` and the optional `aliases`.  It does not accept `flags`, `arguments` or `confirm_prompt`.
+
+```yaml
+name: deploy
+description: Manage deployment of the system
+type: parent
+commands:
+ - # sub commands here
+```
 
 ### `exec` reference
 
