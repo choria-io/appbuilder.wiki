@@ -65,3 +65,36 @@ $ demo think "this is pretty cool"
                 ||----w |
                 ||     ||
 ```
+
+Finally, if you read the YAML file, you may see we made the system configurable, lets look how that works.
+
+Create the following in `/etc/appbuilder/demo-cfg.yaml`
+
+```yaml
+Cowsay: animalsay
+```
+
+Now when we invoke `demo say` it will use `animalsay`:
+
+```
+$ demo say "hello world"
+ _____________
+< hello world >
+ -------------
+ \     ____________
+  \    |__________|
+      /           /\
+     /           /  \
+    /___________/___/|
+    |          |     |
+    |  ==\ /== |     |
+    |   O   O  | \ \ |
+    |     <    |  \ \|
+   /|          |   \ \
+  / |  \_____/ |   / /
+ / /|          |  / /|
+/||\|          | /||\/
+    -------------|
+        | |    | |
+       <__/    \__>
+```
