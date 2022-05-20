@@ -8,8 +8,8 @@ The `appbuilder` projects wraps multiple shell commands in a single user-friendl
 ## Reference
 
  * [Command Components](CommandComponents)
-   * `parent` - zero function placeholder in sub command hierarchies
-   * `exec` - executes commands
+   * [`parent`](CommandComponents#parent-reference) - zero function placeholder in sub command hierarchies
+   * [`exec`](CommandComponents#exec-reference) - executes commands
 
 ## Developer Topics
 
