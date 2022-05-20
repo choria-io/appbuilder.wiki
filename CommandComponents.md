@@ -91,8 +91,9 @@ It requires the the `name`, `description`, `type` and `commands` and the optiona
 name: deploy
 description: Manage deployment of the system
 type: parent
-commands:
- - # sub commands here
+
+# Commands are required for the parent type and should have more than 1
+commands: []
 ```
 
 ### `exec` reference
