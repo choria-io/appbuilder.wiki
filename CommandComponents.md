@@ -122,4 +122,4 @@ arguments:
      required: true
 ```
 
-The only new thing here is the `command` and we show some templating.  This will read the `.Config` hash for a value `Cowsay` if it does not exist it will default to `"cowsay"`. We also see how we can reference the `.Arguments` to access the value supplied by the user, we escape it for shell safety.
+The only new thing here is the `command` and we show some [templating](Templating).  This will read the `.Config` hash for a value `Cowsay` if it does not exist it will default to `"cowsay"`. We also see how we can reference the `.Arguments` to access the value supplied by the user, we escape it for shell safety.
