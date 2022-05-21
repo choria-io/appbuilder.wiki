@@ -48,36 +48,43 @@ Args:
 It's made up of a `commands` member that has these properties:
 
 ```yaml
-# The name in the command: 'example say ....' (required)
-name: say
+name: example
+description: Example application
+version: 1.0.0
+author: Opertions team <ops@example.net>
 
-# Help showng in output of 'example help say' or 'example say --help` (required)
-description: |
-  Says something using the cowsay command
+commands:
+  - 
+    # The name in the command: 'example say ....' (required)
+    name: say
 
-  The command called defaults to cowsay but can be
-  configured using the Cowsay configuration item
+    # Help showng in output of 'example help say' or 'example say --help` (required)
+    description: |
+      Says something using the cowsay command
 
-# Selects the kind of command, see below (required)
-type: exec # or any other known type
+   The command called defaults to cowsay but can be
+   configured using the Cowsay configuration item
 
-# Optionally you can run 'example say hello' or 'example s hello' (optional)
-aliases:
-  - s 
+   # Selects the kind of command, see below (required)
+   type: exec # or any other known type
 
-# Arguments to accept (optional)
-arguments:
- - name: message
-   description: The message to display
-   required: true
+   # Optionally you can run 'example say hello' or 'example s hello' (optional)
+   aliases:
+     - s 
 
-# Flags to accept (optional)
-flags:
-  - name: cowfile
-    description: Use a specific cow file
+   # Arguments to accept (optional)
+   arguments:
+    - name: message
+      description: The message to display
+      required: true
 
-# Sub commands to create below this one (optional, but see specific references)
-commands: []
+   # Flags to accept (optional)
+   flags:
+     - name: cowfile
+       description: Use a specific cow file
+
+   # Sub commands to create below this one (optional, but see specific references)
+   commands: []
 ```
 
 ### `parent` reference
@@ -99,4 +106,20 @@ commands: []
 
 ### `exec` reference
 
-tbd
+An exec runs a command, it is identical to the generic example above and accepts flags, arguments and sub commands.  The only difference is that it adds a `command` item.
+
+Below the example that runs cowsay integrated with configuration:
+
+```yaml
+name: say
+description: Says something using the cowsay command
+type: exec
+command: |
+      {{ default .Config.Cowsay "cowsay" }} "{{ .Arguments.message | escape }}"
+arguments:
+   - name: message
+     description: The message to display
+     required: true
+```
+
+The only new thing here is the `command` and we show some templating.  This will read the `.Config` hash for a value `Cowsay` if it does not exist it will default to `"cowsay"`. We also see how we can reference the `.Arguments` to access the value supplied by the user, we escape it for shell safety.
