@@ -6,6 +6,8 @@ For example the [exec](CommandComponents#exec-reference) command type allows you
 
 We use the Go template language at the moment, it's not the best we might look at something else later.
 
+Only some fields are parsed through templates, the documentation for each [command type](CommandComponents) will call out what is supported.
+
 ## Reference
 
 An example template use was shown in the [exec](CommandComponents#exec-reference) documentation:
