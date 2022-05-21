@@ -120,6 +120,7 @@ environment:
 
 command: |
       {{ default .Config.Cowsay "cowsay" }} "{{ .Arguments.message | escape }}"
+
 arguments:
    - name: message
      description: The message to display
