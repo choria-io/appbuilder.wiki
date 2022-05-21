@@ -2,6 +2,13 @@
 
 Over on our [Releases](https://github.com/choria-io/appbuilder/releases) page you will find binaries, rpms, debs, zip files and more holding the `appbuilder` command. There is just one command and you can place it anywhere in your path.
 
+We publish OS X and Linux homebrew packages:
+
+```
+$ brew tap choria-io/tap
+$ brew install choria-io/tap/appbuilder
+```
+
 ## Hello World
 
 We will make a little command that invokes `cowsay` to demonstrate some of the capabilities of the system.
