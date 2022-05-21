@@ -39,7 +39,7 @@ The command called defaults to cowsay but can be configured using the Cowsay con
 
 Flags:
   --help             Show context-sensitive help (also try --help-long and --help-man).
-  --cowfile=COWFILE  Use a specific cow file
+  --cowfile=FILE     Use a specific cow file
 
 Args:
   <message>  The message to display
