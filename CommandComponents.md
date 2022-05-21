@@ -88,16 +88,18 @@ commands:
    commands: []
 ```
 
-Since version `0.0.4` if a specifc flag or argument has a finite number of options, you can limit it using the `enum` flag, here's an example:
+Since version `0.0.4` if a specifc flag or argument has a finite number of options, you can limit it using the `enum` option and we have a `default` option to complement it, here's an example:
 
 ```yaml
 flags:
   - name: eyes
     description: Control the eyes of the cow
     enum: ["*", "+", "x", "@"]
+    default: "+"
 ```
 
-If any option other than those are supplied an error will be raised.
+If any option other than those are supplied an error will be raised. If `--eyes` is not given it will default to `+`.
+
 ### `parent` reference
 
 A parent is a placeholder, you can have a command like `example deploy status` and `example deploy upgrade`, here the `deploy` is a `parent`. It's just there to group related commands and takes no action on it's own.
