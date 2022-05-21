@@ -108,7 +108,7 @@ commands: []
 
 An exec runs a command, it is identical to the generic example above and accepts flags, arguments and sub commands.  The only difference is that it adds a `command` item.
 
-Below the example that runs cowsay integrated with configuration:
+Below the example that runs cowsay integrated with [configuration](Configuration):
 
 ```yaml
 name: say
