@@ -1,6 +1,6 @@
 To support supplying items like passwords, tokens, custom applications or paths we support loading a per-application configuration file.
 
-This file is stored in `example-cfg.yaml` in the same supported locations as applications.
+This file is stored in `example-cfg.yaml` in the standard [file locations](FileLocations).
 
 It's any valid YAML file, for example:
 
