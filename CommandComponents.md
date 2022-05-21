@@ -62,8 +62,8 @@ commands:
     description: |
       Says something using the cowsay command
 
-   The command called defaults to cowsay but can be
-   configured using the Cowsay configuration item
+      The command called defaults to cowsay but can be
+      configured using the Cowsay configuration item
 
    # Selects the kind of command, see below (required)
    type: exec # or any other known type
