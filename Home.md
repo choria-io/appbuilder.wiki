@@ -3,7 +3,7 @@ The `appbuilder` projects wraps multiple shell commands in a single user-friendl
 ## Overview Topics
 
  * [Introduction](Introduction)
- * [Installation and Getting Started](InstallationAndGettingStarted)
+ * [Installation and Getting Started](InstallationAndGettingStarted) using an end to end working application
 
 ## Reference
 
